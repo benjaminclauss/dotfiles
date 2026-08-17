@@ -1,4 +1,5 @@
 brew "fnm"
+brew "fzf"
 brew "vercel-cli"
 brew "gh"
 brew "pi-coding-agent"
