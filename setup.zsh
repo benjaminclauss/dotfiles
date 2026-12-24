@@ -12,6 +12,9 @@ ln -nfs /Users/$USER/Developer/benjaminclauss/dotfiles/.zshrc /Users/$USER/.zshr
 
 echo "Symlinking ~/.Brewfile."
 ln -nfs /Users/$USER/Developer/benjaminclauss/dotfiles/Brewfile /Users/$USER/.Brewfile
+echo "Symlinking ~/.config/halloy/config.toml..."
+mkdir -p /Users/$USER/.config/halloy
+ln -nfs /Users/$USER/Developer/benjaminclauss/dotfiles/.config/halloy/config.toml /Users/$USER/.config/halloy/config.toml
 
 # Install Ruby Gems.
 bundle install
